@@ -1,0 +1,11 @@
+# Copy to .dev.vars for `wrangler dev`. Every line is optional.
+# PINGROOM_API_BASE=http://localhost:8000
+# GITHUB_WEBHOOK_SECRET=replace-me
+# GITLAB_WEBHOOK_SECRET=replace-me
+# GITLAB_WEBHOOK_SIGNING_TOKEN=whsec_replace-me
+# VERCEL_WEBHOOK_SECRET=replace-me
+# NETLIFY_WEBHOOK_SECRET=replace-me
+# RAILWAY_WEBHOOK_SECRET=replace-me
+# CIRCLECI_WEBHOOK_SECRET=replace-me
+# SENTRY_WEBHOOK_SECRET=replace-me
+# LINEAR_WEBHOOK_SECRET=replace-me

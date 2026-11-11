@@ -1,0 +1,32 @@
+{
+  "id": "evt_deployment_error_01",
+  "type": "deployment.error",
+  "createdAt": 1700000000000,
+  "region": "sfo1",
+  "payload": {
+    "team": {
+      "id": "team_1a2b3c4d5e"
+    },
+    "user": {
+      "id": "usr_6f7g8h9i0j"
+    },
+    "deployment": {
+      "id": "dpl_3mTrVb7YcD9s",
+      "meta": {},
+      "url": "my-app-4kq9x2l-acme.vercel.app",
+      "name": "my-app"
+    },
+    "links": {
+      "deployment": "https://vercel.com/acme/my-app/3mTrVb7YcD9s",
+      "project": "https://vercel.com/acme/my-app"
+    },
+    "target": "production",
+    "project": {
+      "id": "prj_Zk3pQ8rT1v"
+    },
+    "plan": "pro",
+    "regions": [
+      "sfo1"
+    ]
+  }
+}

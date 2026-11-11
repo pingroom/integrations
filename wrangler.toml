@@ -1,0 +1,40 @@
+name = "pingroom-integrations"
+main = "src/index.ts"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["global_fetch_strictly_public"]
+
+# There is deliberately no `routes` block. Whoever deploys this Worker chooses
+# the domain (a route, a custom domain, or the workers.dev address).
+
+# ---------------------------------------------------------------------------
+# Configuration
+# ---------------------------------------------------------------------------
+# PINGROOM_API_BASE is the only origin this Worker ever calls. It defaults to
+# https://api.pingroom.io. Set it only to point a self-hosted deployment at
+# your own PingRoom API; it must be an origin with no path.
+#
+# [vars]
+# PINGROOM_API_BASE = "https://api.pingroom.io"
+
+# ---------------------------------------------------------------------------
+# Secrets (all optional)
+# ---------------------------------------------------------------------------
+# A provider signature secret turns on signature checking for that provider:
+# a missing or wrong signature is answered with 401 and nothing is forwarded.
+# These are SECRETS and MUST NOT live in [vars], which is plaintext and
+# committed. Set them at the edge instead:
+#
+#     npx wrangler secret put GITHUB_WEBHOOK_SECRET
+#
+# GITHUB_WEBHOOK_SECRET         GitHub webhook secret (X-Hub-Signature-256)
+# GITLAB_WEBHOOK_SECRET         GitLab secret token (X-Gitlab-Token)
+# GITLAB_WEBHOOK_SIGNING_TOKEN  GitLab signing token (webhook-signature)
+# VERCEL_WEBHOOK_SECRET         Vercel webhook secret (x-vercel-signature)
+# NETLIFY_WEBHOOK_SECRET        Netlify JWS secret token (X-Webhook-Signature)
+# RAILWAY_WEBHOOK_SECRET        Value of the X-Webhook-Secret custom header
+# CIRCLECI_WEBHOOK_SECRET       CircleCI secret token (circleci-signature)
+# SENTRY_WEBHOOK_SECRET         Sentry integration Client Secret
+# LINEAR_WEBHOOK_SECRET         Linear webhook signing secret
+#
+# For local dev, put them in `.dev.vars` (gitignored) instead. See
+# `.dev.vars.example`.

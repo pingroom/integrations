@@ -1,0 +1,35 @@
+{
+  "id": "evt_deployment_created_01",
+  "type": "deployment.created",
+  "createdAt": 1700000000000,
+  "region": "sfo1",
+  "payload": {
+    "team": {
+      "id": "team_1a2b3c4d5e"
+    },
+    "user": {
+      "id": "usr_6f7g8h9i0j"
+    },
+    "alias": [
+      "my-app.example.com"
+    ],
+    "deployment": {
+      "id": "dpl_8hGxKq2LpN4w",
+      "meta": {},
+      "url": "my-app-4kq9x2l-acme.vercel.app",
+      "name": "my-app"
+    },
+    "links": {
+      "deployment": "https://vercel.com/acme/my-app/8hGxKq2LpN4w",
+      "project": "https://vercel.com/acme/my-app"
+    },
+    "target": "production",
+    "project": {
+      "id": "prj_Zk3pQ8rT1v"
+    },
+    "plan": "pro",
+    "regions": [
+      "sfo1"
+    ]
+  }
+}

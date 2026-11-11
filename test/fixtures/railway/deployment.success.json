@@ -1,0 +1,35 @@
+{
+  "type": "Deployment.success",
+  "details": {
+    "id": "8107edff-4b8e-44fc-b43a-04566e847a2a",
+    "source": "GitHub",
+    "branch": "main",
+    "commitHash": "abc123",
+    "commitAuthor": "octocat",
+    "commitMessage": "fix: handle null response"
+  },
+  "resource": {
+    "workspace": {
+      "id": "0e1d9c3a-5b7f-4a21-8c46-3f2b9d7e1a50",
+      "name": "Acme"
+    },
+    "project": {
+      "id": "6a4b2c1d-9e8f-4d37-a5b6-1c2d3e4f5a6b",
+      "name": "my-project"
+    },
+    "environment": {
+      "id": "b7c6d5e4-f3a2-4b1c-9d8e-7f6a5b4c3d2e",
+      "name": "production",
+      "isEphemeral": false
+    },
+    "service": {
+      "id": "c1d2e3f4-a5b6-4c7d-8e9f-0a1b2c3d4e5f",
+      "name": "api"
+    },
+    "deployment": {
+      "id": "8107edff-4b8e-44fc-b43a-04566e847a2a"
+    }
+  },
+  "severity": "INFO",
+  "timestamp": "2025-11-21T23:48:42.311Z"
+}

@@ -163,7 +163,7 @@ async function readJsonObject(res: Response): Promise<JsonObject | null> {
 }
 
 /** The response body as text, or null when it is longer than `max` bytes or unreadable. */
-export async function readCapped(res: Response, max: number): Promise<string | null> {
+async function readCapped(res: Response, max: number): Promise<string | null> {
   if (res.body === null) {
     return "";
   }

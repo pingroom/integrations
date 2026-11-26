@@ -9,7 +9,3 @@
 # CIRCLECI_WEBHOOK_SECRET=replace-me
 # SENTRY_WEBHOOK_SECRET=replace-me
 # LINEAR_WEBHOOK_SECRET=replace-me
-# The GitHub inbox Worker (wrangler.inbox.toml) reads these; the webhook Worker ignores them.
-# GITHUB_TOKEN=ghp_replace-me
-# PINGROOM_WEBHOOK_URL=http://localhost:8000/api/webhooks/ROOMCODE/SECRET
-# GITHUB_REASONS=all

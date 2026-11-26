@@ -1,7 +1,7 @@
 {
   "name": "pingroom-integrations",
   "version": "0.1.0",
-  "description": "Cloudflare Worker that turns GitHub, GitLab, Vercel, Netlify, Railway, CircleCI, Sentry and Linear webhooks into PingRoom Pings and live progress cards.",
+  "description": "Cloudflare Workers that turn GitHub, GitLab, Vercel, Netlify, Railway, CircleCI, Sentry and Linear webhooks, and a person's GitHub notifications, into PingRoom Pings and live progress cards.",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -9,6 +9,9 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "tail": "wrangler tail",
+    "dev:inbox": "wrangler dev -c wrangler.inbox.toml --test-scheduled",
+    "deploy:inbox": "wrangler deploy -c wrangler.inbox.toml",
+    "tail:inbox": "wrangler tail -c wrangler.inbox.toml",
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },

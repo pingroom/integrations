@@ -1,0 +1,28 @@
+{
+  "name": "@pingroom/metric-sync",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run --dir test",
+    "provision": "node dist/src/credentials/provision.js",
+    "metrics": "node dist/src/cli.js"
+  },
+  "dependencies": {
+    "libsodium-wrappers": "0.9.0",
+    "oci-common": "2.150.1",
+    "oci-keymanagement": "2.150.1",
+    "pg": "8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/pg": "8.23.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}
